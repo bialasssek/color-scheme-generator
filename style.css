@@ -1,0 +1,115 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+}
+
+header {
+	background-color: #fff;
+	padding: 1.5em 0.875em;
+	box-shadow: 0 4px 11px 0 #0000002f;
+	border: 1px solid #d1d5db;
+}
+
+form {
+	display: flex;
+	gap: 0.75em; /* Adjust as needed */
+	justify-content: center;
+	align-items: center;
+}
+input {
+	background-color: #d1d5db;
+	border: 2px solid #d1d5db;
+	min-height: 40px;
+	width: 60px;
+}
+
+select {
+	width: 250px;
+	padding: 0.625em 1.6875em 0.625em 0.75em;
+}
+
+button,
+select {
+	border: 1px solid #b4b4b4;
+	border-radius: 3px;
+	background-color: #fff;
+}
+button {
+	padding: 0.7em 1.2em;
+	cursor: pointer;
+	background-color: #000;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	font-weight: 500;
+	transition: background 0.2s, box-shadow 0.2s;
+	box-shadow: 0 2px 8px #0001;
+}
+
+button:hover,
+button:focus {
+	background-color: #ff7f50;
+	box-shadow: 0 4px 12px #0002;
+	outline: none;
+}
+
+html,
+body {
+	height: 100%; /* allow full height usage */
+}
+
+main {
+	height: calc(100vh - 100px); /* adjust 100px to the height of header */
+}
+
+.colors-wrap {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	height: 100%; /* make the grid take up full main height */
+}
+
+.color-wrap {
+	display: flex;
+	flex-direction: column;
+}
+
+.color-block {
+	flex: 1;
+	background-color: #f55a5a;
+	box-shadow: 0 2px 8px #0001;
+	margin-bottom: 0.5em;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.color-code {
+	text-align: center;
+	color: #333;
+	padding: 1em 0 2em 0;
+	font-size: 0.875rem;
+}
+.copy-btn {
+	display: none;
+	font-size: 0.875rem;
+	font-weight: 500;
+}
+
+.color-block:hover .copy-btn {
+	display: block;
+}
+.copy-btn:active {
+	transform: scale(0.96);
+	border: none;
+	outline: none;
+}
+.copy-btn.copied {
+	border: none;
+	outline: none;
+	transform: scale(1.05);
+}
